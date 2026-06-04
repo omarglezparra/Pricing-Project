@@ -1,0 +1,10 @@
+qiskit
+qiskit-ibm-runtime
+requests
+pandas
+numpy
+matplotlib
+scikit-learn
+ipywidgets
+nbformat
+pytest

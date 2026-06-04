@@ -1,0 +1,48 @@
+{
+  "offers": [
+    {
+      "offer_id": "DL-ATL-LAX-2026-07-15-MAIN",
+      "origin": "ATL",
+      "destination": "LAX",
+      "departure_date": "2026-07-15",
+      "cabin": "main",
+      "current_price": 420.0,
+      "expected_demand": 180,
+      "elasticity": -1.18,
+      "variable_cost": 72.0
+    },
+    {
+      "offer_id": "DL-ATL-LAX-2026-07-15-PREM",
+      "origin": "ATL",
+      "destination": "LAX",
+      "departure_date": "2026-07-15",
+      "cabin": "premium",
+      "current_price": 880.0,
+      "expected_demand": 46,
+      "elasticity": -0.82,
+      "variable_cost": 145.0
+    },
+    {
+      "offer_id": "DL-JFK-LHR-2026-08-02-MAIN",
+      "origin": "JFK",
+      "destination": "LHR",
+      "departure_date": "2026-08-02",
+      "cabin": "main",
+      "current_price": 760.0,
+      "expected_demand": 132,
+      "elasticity": -1.05,
+      "variable_cost": 180.0
+    },
+    {
+      "offer_id": "DL-JFK-LHR-2026-08-02-PREM",
+      "origin": "JFK",
+      "destination": "LHR",
+      "departure_date": "2026-08-02",
+      "cabin": "premium",
+      "current_price": 1840.0,
+      "expected_demand": 38,
+      "elasticity": -0.72,
+      "variable_cost": 360.0
+    }
+  ]
+}

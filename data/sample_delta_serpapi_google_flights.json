@@ -1,0 +1,93 @@
+{
+  "search_metadata": {
+    "status": "Success"
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "ATL",
+    "arrival_id": "LAX",
+    "outbound_date": "2026-07-15",
+    "currency": "USD",
+    "include_airlines": "DL",
+    "travel_class": 1
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "airline": "Delta",
+          "flight_number": "DL 501",
+          "departure_airport": {
+            "id": "ATL",
+            "time": "2026-07-15 09:10"
+          },
+          "arrival_airport": {
+            "id": "LAX",
+            "time": "2026-07-15 10:55"
+          }
+        }
+      ],
+      "total_duration": 285,
+      "price": 420,
+      "type": "One way"
+    },
+    {
+      "flights": [
+        {
+          "airline": "Delta",
+          "flight_number": "DL 331",
+          "departure_airport": {
+            "id": "ATL",
+            "time": "2026-07-15 17:30"
+          },
+          "arrival_airport": {
+            "id": "LAX",
+            "time": "2026-07-15 19:15"
+          }
+        }
+      ],
+      "total_duration": 285,
+      "price": 455,
+      "type": "One way"
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "airline": "Delta",
+          "flight_number": "DL 812",
+          "departure_airport": {
+            "id": "ATL",
+            "time": "2026-07-15 21:05"
+          },
+          "arrival_airport": {
+            "id": "LAX",
+            "time": "2026-07-15 22:50"
+          }
+        }
+      ],
+      "total_duration": 285,
+      "price": 510,
+      "type": "One way"
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 420,
+    "price_level": "typical",
+    "typical_price_range": [
+      380,
+      530
+    ],
+    "price_history": [
+      [
+        1782864000,
+        390
+      ],
+      [
+        1782950400,
+        420
+      ]
+    ]
+  }
+}
